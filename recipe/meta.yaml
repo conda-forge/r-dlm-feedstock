@@ -3,7 +3,7 @@
 
 package:
   name: r-dlm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 73e371de6e0849f943198da3c142248fe08a19551f0336c6c2d4afbf550f5f43
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
